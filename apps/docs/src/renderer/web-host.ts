@@ -159,6 +159,7 @@ export function installWebDesktop(): void {
     getPathForFile: () => '',
     fontAliases: async () => ({}),
     spellIsMisspelled: () => false,
+    spellAreMisspelled: (words: string[]) => words.map(() => false),
     spellSuggestions: () => [],
     spellLanguages: async () => ({ active: ['en-US'], available: ['en-US'] }),
     spellSetLanguages: async () => ({ active: ['en-US'], available: ['en-US'] }),
