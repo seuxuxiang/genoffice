@@ -29,6 +29,9 @@ electron-builder.env
 # Playwright artifacts
 /test-results/
 
+# B/S API dev data
+.genoffice-data/
+
 .cursor/rules/git-remote.mdc
 __pycache__/
 /notes/
