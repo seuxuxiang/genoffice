@@ -1,0 +1,27 @@
+{
+  "name": "@genoffice/api",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "description": "GenOffice B/S API: multi-tenant document service with OIDC BFF",
+  "main": "./dist/index.js",
+  "scripts": {
+    "prebuild": "npm run build -w @genoffice/host-contract",
+    "build": "tsc -p tsconfig.build.json",
+    "prestart": "npm run build -w @genoffice/host-contract",
+    "start": "node dist/index.js",
+    "pretypecheck": "npm run build -w @genoffice/host-contract",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run build -w @genoffice/host-contract",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@genoffice/host-contract": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

@@ -9,6 +9,11 @@
   "scripts": {
     "dev": "electron-vite dev",
     "dev:renderer": "vite --config vite.renderer.config.ts",
+    "dev:web": "vite --config vite.web.config.ts",
+    "prebuild:web": "npm run build -w @genoffice/host-contract",
+    "build:web": "vite build --config vite.web.config.ts",
+    "pretypecheck:web": "npm run build -w @genoffice/host-contract",
+    "typecheck:web": "tsc --noEmit -p tsconfig.web.json",
     "build": "electron-vite build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -94,6 +99,8 @@
   "dependencies": {
     "@genoffice/electron-utils": "*",
     "@genoffice/font-metrics": "*",
+    "@genoffice/host-bridge": "*",
+    "@genoffice/host-contract": "*",
     "electron-updater": "^6.8.9",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.2.108",

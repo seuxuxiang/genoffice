@@ -23,8 +23,10 @@
       "@genoffice/agent-core": ["../../packages/agent-core/src/index.ts"],
       "@genoffice/i18n": ["../../packages/i18n/src/index.ts"],
       "@genoffice/ui": ["../../packages/ui/src/index.ts"],
-      "@genoffice/xlsx-gateway/*": ["../../packages/xlsx-gateway/src/*"]
+      "@genoffice/xlsx-gateway/*": ["../../packages/xlsx-gateway/src/*"],
+      "@genoffice/host-contract": ["../../packages/host-contract/src/index.ts"],
+      "@genoffice/host-bridge": ["../../packages/host-bridge/src/index.ts"]
     }
   },
-  "include": ["src", "tests", "electron.vite.config.ts", "vitest.config.ts"]
+  "include": ["src", "tests", "electron.vite.config.ts", "vite.web.config.ts", "vitest.config.ts"]
 }
