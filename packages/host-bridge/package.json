@@ -1,0 +1,23 @@
+{
+  "name": "@genoffice/host-bridge",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser host bridge: document/session HTTP clients and the generic web DesktopApi shell",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@genoffice/host-contract": "*"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

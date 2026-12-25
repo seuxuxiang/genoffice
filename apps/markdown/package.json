@@ -9,9 +9,12 @@
   "scripts": {
     "dev": "electron-vite dev",
     "dev:renderer": "vite --config vite.renderer.config.ts",
+    "dev:web": "vite --config vite.web.config.ts",
     "build": "electron-vite build",
+    "build:web": "vite build --config vite.web.config.ts",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "typecheck:web": "tsc --noEmit -p tsconfig.web.json"
   },
   "devDependencies": {
     "@codemirror/autocomplete": "^6.20.3",
@@ -63,6 +66,8 @@
   },
   "author": "GenOffice",
   "dependencies": {
+    "@genoffice/host-bridge": "*",
+    "@genoffice/host-contract": "*",
     "@tiptap/extension-mathematics": "3.31.0",
     "katex": "^0.18.2",
     "json5": "^2.2.3",

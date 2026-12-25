@@ -47,3 +47,5 @@ export {
   mediaAnalysisAvailable,
 } from './media'
 export { AI_SEARCH_PROVIDERS } from './search-settings'
+/** Fresh settings for a deployment that has no saved AI configuration yet. */
+export { defaultAiSettings } from './providers'

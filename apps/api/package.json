@@ -1,0 +1,26 @@
+{
+  "name": "@genoffice/api",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "description": "B/S host: document API, session auth and static hosting for every GenOffice web app",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node dist/index.js",
+    "dev": "node scripts/build.mjs && node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@genoffice/host-contract": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "esbuild": "0.25.12",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

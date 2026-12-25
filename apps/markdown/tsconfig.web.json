@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@genoffice/host-contract": ["../../packages/host-contract/src/index.ts"],
+      "@genoffice/host-bridge": ["../../packages/host-bridge/src/index.ts"]
+    }
+  },
+  "include": ["src", "vite.web.config.ts"]
+}
