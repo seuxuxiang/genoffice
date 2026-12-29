@@ -47,3 +47,6 @@ export {
   mediaAnalysisAvailable,
 } from './media'
 export { AI_SEARCH_PROVIDERS } from './search-settings'
+
+/** 网页端首次启动用的空 AI 配置。 */
+export { defaultAiSettings } from './providers'

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GenOffice</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">G</span>
+        <div>
+          <h1>GenOffice</h1>
+          <p class="tagline">全部编辑器都在浏览器里运行</p>
+        </div>
+      </div>
+      <div class="session">
+        <span id="session-name" class="session-name">…</span>
+        <button id="logout" class="ghost" type="button">退出</button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <h2>文档</h2>
+          <p id="document-summary" class="muted">正在载入…</p>
+        </div>
+        <div class="actions">
+          <label class="search"><span class="sr-only">搜索文档</span><input id="search" type="search" placeholder="搜索文件名" autocomplete="off" /></label>
+          <select id="app-filter" aria-label="按应用筛选"><option value="">全部应用</option></select>
+          <button id="upload" class="primary" type="button">上传文档</button>
+        </div>
+      </section>
+      <section class="apps" id="apps" aria-label="应用"></section>
+      <section class="documents">
+        <table>
+          <thead>
+            <tr><th>名称</th><th>应用</th><th>大小</th><th>更新时间</th><th>版本</th><th class="row-actions"></th></tr>
+          </thead>
+          <tbody id="documents"></tbody>
+        </table>
+        <p id="empty" class="empty" hidden>还没有文档，上传一个开始使用。</p>
+        <div class="more"><button id="load-more" class="ghost" type="button" hidden>载入更多</button></div>
+      </section>
+    </main>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "@genoffice/portal",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "description": "Web 门户：在浏览器里打开文档并进入对应编辑器",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@genoffice/host-bridge": "*",
+    "@genoffice/host-contract": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}

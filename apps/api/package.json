@@ -1,0 +1,22 @@
+{
+  "name": "@genoffice/api",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "description": "B/S 服务端：文档 API、会话认证与各 Web 应用的静态托管",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node dist/index.js",
+    "dev": "node scripts/build.mjs && node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@genoffice/host-contract": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "esbuild": "0.25.12",
+    "typescript": "^5.9.3"
+  }
+}
